@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300" role="img" aria-label="LumiDesk — Quietly building open-source tools for focused individuals." font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif">
+  <title>LumiDesk — Quietly building open-source tools for focused individuals.</title>
+  <defs>
+    <linearGradient id="ld-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b16"/>
+      <stop offset="0.55" stop-color="#0c1530"/>
+      <stop offset="1" stop-color="#111c3c"/>
+    </linearGradient>
+    <linearGradient id="ld-mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b7bff"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <linearGradient id="ld-word" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#c7d2fe"/>
+    </linearGradient>
+    <radialGradient id="ld-glow-violet" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#6d5efc" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#6d5efc" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ld-glow-cyan" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ld-orb-aura" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#8b7bff" stop-opacity="0.5"/>
+      <stop offset="0.55" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ld-orb" cx="0.36" cy="0.32" r="0.78">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.28" stop-color="#dbe4ff"/>
+      <stop offset="0.62" stop-color="#8b7bff"/>
+      <stop offset="1" stop-color="#4c3ed6"/>
+    </radialGradient>
+    <pattern id="ld-dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" fill-opacity="0.075"/>
+    </pattern>
+    <clipPath id="ld-round">
+      <rect width="1280" height="300" rx="24"/>
+    </clipPath>
+    <path id="ld-spark" d="M0 -22 C2.8 -8 8 -2.8 22 0 C8 2.8 2.8 8 0 22 C-2.8 8 -8 2.8 -22 0 C-8 -2.8 -2.8 -8 0 -22 Z"/>
+  </defs>
+
+  <g clip-path="url(#ld-round)">
+    <rect width="1280" height="300" fill="url(#ld-bg)"/>
+    <rect width="1280" height="300" fill="url(#ld-dots)"/>
+    <circle cx="1150" cy="20" r="370" fill="url(#ld-glow-violet)"/>
+    <circle cx="1000" cy="320" r="300" fill="url(#ld-glow-cyan)"/>
+
+    <!-- Orbit system -->
+    <g fill="none" stroke="#ffffff">
+      <circle cx="1084" cy="150" r="92" stroke-opacity="0.12"/>
+      <circle cx="1084" cy="150" r="134" stroke-opacity="0.08"/>
+      <circle cx="1084" cy="150" r="178" stroke-opacity="0.055"/>
+    </g>
+    <path d="M 1084 54 A 96 96 0 0 1 1180 150" fill="none" stroke="url(#ld-mark)" stroke-width="2" stroke-linecap="round" stroke-opacity="0.9"/>
+    <path d="M 1084 246 A 96 96 0 0 1 988 150" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" stroke-opacity="0.16"/>
+    <circle cx="1072" cy="54" r="3.5" fill="#22d3ee"/>
+    <circle cx="1072" cy="54" r="9" fill="#22d3ee" fill-opacity="0.18"/>
+    <circle cx="1210" cy="188" r="3" fill="#c4b5fd"/>
+    <circle cx="1210" cy="188" r="8" fill="#c4b5fd" fill-opacity="0.16"/>
+
+    <!-- The light -->
+    <circle cx="1084" cy="150" r="112" fill="url(#ld-orb-aura)"/>
+    <circle cx="1084" cy="150" r="42" fill="#8b7bff" fill-opacity="0.18"/>
+    <circle cx="1084" cy="150" r="29" fill="url(#ld-orb)"/>
+    <circle cx="1084" cy="150" r="42" fill="none" stroke="#ffffff" stroke-opacity="0.16"/>
+    <circle cx="1075" cy="140" r="7" fill="#ffffff" fill-opacity="0.72"/>
+    <circle cx="1075" cy="140" r="13" fill="#ffffff" fill-opacity="0.16"/>
+
+    <!-- Sparkles -->
+    <g fill="#ffffff">
+      <use href="#ld-spark" transform="translate(972 68) scale(0.42)" opacity="0.72"/>
+      <use href="#ld-spark" transform="translate(1204 234) scale(0.34)" opacity="0.5"/>
+      <use href="#ld-spark" transform="translate(1016 254) scale(0.26)" opacity="0.38"/>
+      <use href="#ld-spark" transform="translate(1182 66) scale(0.22)" opacity="0.42"/>
+      <use href="#ld-spark" transform="translate(748 86) scale(0.2)" opacity="0.2"/>
+    </g>
+
+    <!-- Brand mark -->
+    <rect x="76" y="86" width="58" height="58" rx="17" fill="url(#ld-mark)"/>
+    <rect x="76.75" y="86.75" width="56.5" height="56.5" rx="16.25" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1.5"/>
+    <use href="#ld-spark" transform="translate(105 115) scale(0.96)" fill="#ffffff"/>
+    <circle cx="121" cy="100" r="2.4" fill="#ffffff" fill-opacity="0.9"/>
+
+    <!-- Copy -->
+    <text x="154" y="132" font-size="66" font-weight="700" letter-spacing="-1.5" fill="url(#ld-word)">LumiDesk</text>
+    <text x="155" y="172" font-size="21.5" font-weight="400" letter-spacing="0.1" fill="#b9c5e8">Quietly building open-source tools for focused individuals.</text>
+
+    <!-- Pills -->
+    <g font-size="11.5" font-weight="600" letter-spacing="1.15" fill="#d7defa">
+      <rect x="154.5" y="195.5" width="116" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="212.5" y="215" text-anchor="middle">OPEN SOURCE</text>
+      <rect x="282.5" y="195.5" width="112" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="338.5" y="215" text-anchor="middle">LOCAL-FIRST</text>
+      <rect x="406.5" y="195.5" width="190" height="30" rx="15" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.16"/>
+      <text x="501.5" y="215" text-anchor="middle">THOUGHTFUL SOFTWARE</text>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1279" height="299" rx="23.5" fill="none" stroke="#ffffff" stroke-opacity="0.1"/>
+</svg>

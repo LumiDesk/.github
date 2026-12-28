@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="360" viewBox="0 0 420 360" role="img" aria-label="语言分布 — Dart 47.0% · TypeScript 45.7% · JavaScript 2.0% · Kotlin 1.3% · Stylus 1.2% · Rust 1.0% · Pug 0.7% · Vue 0.5% · 其他 (6) 0.6%" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif">
+<title>语言分布 — Dart 47.0% · TypeScript 45.7% · JavaScript 2.0% · Kotlin 1.3% · Stylus 1.2% · Rust 1.0% · Pug 0.7% · Vue 0.5% · 其他 (6) 0.6%</title>
+<rect x="0.5" y="0.5" width="419" height="359" rx="18" fill="#0d1117" stroke="#263244"/>
+<text x="24" y="33" font-size="18" font-weight="700" fill="#e6edf7">语言分布</text>
+<text x="24" y="54" font-size="12.5" fill="#7f8ea3">按代码量统计全部公开仓库</text>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#1b2637" stroke-width="24"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#00b4ab" stroke-width="24" stroke-dasharray="200.77 226.49" stroke-dashoffset="0.00" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#3178c6" stroke-width="24" stroke-dasharray="195.31 231.94" stroke-dashoffset="-200.77" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#f1e05a" stroke-width="24" stroke-dasharray="8.74 418.51" stroke-dashoffset="-396.08" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#a97bff" stroke-width="24" stroke-dasharray="5.70 421.56" stroke-dashoffset="-404.83" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#ff6347" stroke-width="24" stroke-dasharray="4.91 422.34" stroke-dashoffset="-410.52" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#dea584" stroke-width="24" stroke-dasharray="4.32 422.94" stroke-dashoffset="-415.44" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#c08466" stroke-width="24" stroke-dasharray="2.80 424.46" stroke-dashoffset="-419.76" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#41b883" stroke-width="24" stroke-dasharray="2.25 425.00" stroke-dashoffset="-422.56" transform="rotate(-90 116 214)"/>
+<circle cx="116" cy="214" r="68" fill="none" stroke="#64748b" stroke-width="24" stroke-dasharray="2.45 424.81" stroke-dashoffset="-424.81" transform="rotate(-90 116 214)"/>
+<circle cx="218" cy="105.5" r="5" fill="#00b4ab"/>
+<text x="232" y="110" font-size="13" font-weight="500" fill="#e6edf7">Dart</text>
+<text x="396" y="110" text-anchor="end" font-size="12" fill="#7f8ea3">47.0%</text>
+<circle cx="218" cy="131.5" r="5" fill="#3178c6"/>
+<text x="232" y="136" font-size="13" font-weight="500" fill="#e6edf7">TypeScript</text>
+<text x="396" y="136" text-anchor="end" font-size="12" fill="#7f8ea3">45.7%</text>
+<circle cx="218" cy="157.5" r="5" fill="#f1e05a"/>
+<text x="232" y="162" font-size="13" font-weight="500" fill="#e6edf7">JavaScript</text>
+<text x="396" y="162" text-anchor="end" font-size="12" fill="#7f8ea3">2.0%</text>
+<circle cx="218" cy="183.5" r="5" fill="#a97bff"/>
+<text x="232" y="188" font-size="13" font-weight="500" fill="#e6edf7">Kotlin</text>
+<text x="396" y="188" text-anchor="end" font-size="12" fill="#7f8ea3">1.3%</text>
+<circle cx="218" cy="209.5" r="5" fill="#ff6347"/>
+<text x="232" y="214" font-size="13" font-weight="500" fill="#e6edf7">Stylus</text>
+<text x="396" y="214" text-anchor="end" font-size="12" fill="#7f8ea3">1.2%</text>
+<circle cx="218" cy="235.5" r="5" fill="#dea584"/>
+<text x="232" y="240" font-size="13" font-weight="500" fill="#e6edf7">Rust</text>
+<text x="396" y="240" text-anchor="end" font-size="12" fill="#7f8ea3">1.0%</text>
+<circle cx="218" cy="261.5" r="5" fill="#c08466"/>
+<text x="232" y="266" font-size="13" font-weight="500" fill="#e6edf7">Pug</text>
+<text x="396" y="266" text-anchor="end" font-size="12" fill="#7f8ea3">0.7%</text>
+<circle cx="218" cy="287.5" r="5" fill="#41b883"/>
+<text x="232" y="292" font-size="13" font-weight="500" fill="#e6edf7">Vue</text>
+<text x="396" y="292" text-anchor="end" font-size="12" fill="#7f8ea3">0.5%</text>
+<circle cx="218" cy="313.5" r="5" fill="#64748b"/>
+<text x="232" y="318" font-size="13" font-weight="500" fill="#e6edf7">其他 (6)</text>
+<text x="396" y="318" text-anchor="end" font-size="12" fill="#7f8ea3">0.6%</text>
+<text x="116" y="216" text-anchor="middle" font-size="30" font-weight="700" letter-spacing="-0.8" fill="#e6edf7">16</text>
+<text x="116" y="237" text-anchor="middle" font-size="12" fill="#7f8ea3">个仓库</text>
+</svg>

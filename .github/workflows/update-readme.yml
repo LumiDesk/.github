@@ -1,4 +1,4 @@
-name: Update profile README
+name: Refresh organization profile
 
 on:
   schedule:
@@ -9,11 +9,11 @@ permissions:
   contents: write
 
 concurrency:
-  group: update-readme
+  group: refresh-organization-profile
   cancel-in-progress: true
 
 jobs:
-  update:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -22,19 +22,19 @@ jobs:
         with:
           node-version: 22
 
-      - name: 生成开源项目表
+      - name: Refresh tables, tech stack, and charts
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/update-readme.mjs
 
-      - name: 有变更则提交
+      - name: Commit generated changes
         run: |
-          if [[ -n "$(git status --porcelain profile/README.md)" ]]; then
+          if [[ -n "$(git status --porcelain profile data)" ]]; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add profile/README.md
-            git commit -m "chore: 自动刷新开源项目表"
+            git add profile data
+            git commit -m "chore: refresh profile README and charts"
             git push
           else
-            echo "项目表无变化，跳过提交。"
+            echo "Nothing changed; skipping commit."
           fi
