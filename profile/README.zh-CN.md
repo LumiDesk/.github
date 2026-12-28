@@ -1,18 +1,9 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/banner.svg" alt="LumiDesk — Quietly building open-source tools for focused individuals." width="100%" />
-
-<br />
-
-**安静地打造面向专注之人的开源工具。**
-
-[English](https://github.com/LumiDesk/.github/blob/main/profile/README.md) · [简体中文](https://github.com/LumiDesk/.github/blob/main/profile/README.zh-CN.md)
-
-<br />
-
-[![GitHub](https://img.shields.io/badge/GitHub-LumiDesk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LumiDesk)
-[![Email](https://img.shields.io/badge/talyra42%40outlook.com-EA4335?style=flat-square)](mailto:talyra42@outlook.com)
-
+<p><img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/banner.svg" alt="LumiDesk — Quietly building open-source tools for focused individuals." width="100%" align="top"></p>
+<p><strong>安静地打造面向专注之人的开源工具。</strong></p>
+<p><a href="https://github.com/LumiDesk/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/LumiDesk/.github/blob/main/profile/README.zh-CN.md">简体中文</a></p>
+<p><a href="https://github.com/LumiDesk"><img src="https://img.shields.io/badge/GitHub-LumiDesk-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+<a href="mailto:talyra42@outlook.com"><img src="https://img.shields.io/badge/talyra42%40outlook.com-EA4335?style=flat-square" alt="Email"></a></p>
 </div>
 
 ## ✦ 关于 LumiDesk
@@ -33,26 +24,20 @@
 
 <sub>以下数字与图表全部根据公开仓库自动生成。</sub>
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/stats-dark.svg">
-  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/stats-light.svg" alt="LumiDesk 数据一览：活跃项目、已归档项目、累计 Star 与主要语言" width="100%">
-</picture>
+  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/stats-light.svg" alt="LumiDesk 数据一览：活跃项目、已归档项目、累计 Star 与主要语言" width="100%" align="top">
+</picture></p>
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/star-history-dark.svg">
-  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/star-history-light.svg" alt="LumiDesk 仓库累计 GitHub Star 增长趋势" width="100%">
-</picture>
+  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/star-history-light.svg" alt="LumiDesk 仓库累计 GitHub Star 增长趋势" width="100%" align="top">
+</picture></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/languages-dark.svg">
-    <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/languages-light.svg" alt="按代码量统计的 LumiDesk 语言分布" width="48%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/repositories-dark.svg">
-    <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/repositories-light.svg" alt="Star 最多的 LumiDesk 仓库" width="48%">
-  </picture>
-</p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/charts-row-dark.svg">
+  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/zh/charts-row-light.svg" alt="按代码量统计的 LumiDesk 语言分布与 Star 最多的 LumiDesk 仓库" width="100%" align="top">
+</picture></p>
 
 ## 📦 开源项目
 

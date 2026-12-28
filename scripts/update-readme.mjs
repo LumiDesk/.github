@@ -20,6 +20,7 @@ import {
   renderStarHistorySvg,
   renderLanguagesSvg,
   renderRepositoriesSvg,
+  renderChartsRowSvg,
 } from './lib/charts.mjs';
 
 const ORG = 'LumiDesk';
@@ -296,6 +297,14 @@ async function main() {
       await writeIfChanged(
         `${locale.assets}/repositories-${theme}.svg`,
         renderRepositoriesSvg(repoChartData, labels, palette),
+      );
+      await writeIfChanged(
+        `${locale.assets}/charts-row-${theme}.svg`,
+        renderChartsRowSvg(
+          { languages, repoCount: repos.length, ...repoChartData },
+          labels,
+          palette,
+        ),
       );
     }
   }

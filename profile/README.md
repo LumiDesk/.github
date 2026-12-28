@@ -1,18 +1,9 @@
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/banner.svg" alt="LumiDesk — Quietly building open-source tools for focused individuals." width="100%" />
-
-<br />
-
-**Quietly building open-source tools for focused individuals.**
-
-[English](https://github.com/LumiDesk/.github/blob/main/profile/README.md) · [简体中文](https://github.com/LumiDesk/.github/blob/main/profile/README.zh-CN.md)
-
-<br />
-
-[![GitHub](https://img.shields.io/badge/GitHub-LumiDesk-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/LumiDesk)
-[![Email](https://img.shields.io/badge/talyra42%40outlook.com-EA4335?style=flat-square)](mailto:talyra42@outlook.com)
-
+<p><img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/banner.svg" alt="LumiDesk — Quietly building open-source tools for focused individuals." width="100%" align="top"></p>
+<p><strong>Quietly building open-source tools for focused individuals.</strong></p>
+<p><a href="https://github.com/LumiDesk/.github/blob/main/profile/README.md">English</a> · <a href="https://github.com/LumiDesk/.github/blob/main/profile/README.zh-CN.md">简体中文</a></p>
+<p><a href="https://github.com/LumiDesk"><img src="https://img.shields.io/badge/GitHub-LumiDesk-181717?style=flat-square&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+<a href="mailto:talyra42@outlook.com"><img src="https://img.shields.io/badge/talyra42%40outlook.com-EA4335?style=flat-square" alt="Email"></a></p>
 </div>
 
 ## ✦ About
@@ -31,26 +22,20 @@ No noise. No lock-in. Just tools we wanted to use ourselves, made carefully enou
 
 <sub>Every figure and chart below is generated automatically from our public repositories.</sub>
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/stats-dark.svg">
-  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/stats-light.svg" alt="LumiDesk at a glance: active projects, archived projects, total stars, and primary languages" width="100%">
-</picture>
+  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/stats-light.svg" alt="LumiDesk at a glance: active projects, archived projects, total stars, and primary languages" width="100%" align="top">
+</picture></p>
 
-<picture>
+<p><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/star-history-dark.svg">
-  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/star-history-light.svg" alt="Cumulative GitHub stars for LumiDesk repositories over time" width="100%">
-</picture>
+  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/star-history-light.svg" alt="Cumulative GitHub stars for LumiDesk repositories over time" width="100%" align="top">
+</picture></p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/languages-dark.svg">
-    <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/languages-light.svg" alt="Language mix across LumiDesk repositories by code volume" width="48%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/repositories-dark.svg">
-    <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/repositories-light.svg" alt="Most starred LumiDesk repositories" width="48%">
-  </picture>
-</p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/charts-row-dark.svg">
+  <img src="https://raw.githubusercontent.com/LumiDesk/.github/main/profile/assets/en/charts-row-light.svg" alt="Language mix by code volume and most starred LumiDesk repositories" width="100%" align="top">
+</picture></p>
 
 ## 📦 Open-source projects
 

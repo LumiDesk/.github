@@ -1,6 +1,11 @@
 // SVG chart renderers for the LumiDesk organization profile.
 // Everything here is dependency-free so the GitHub Actions workflow does not
 // need to install any packages before generating the assets.
+//
+// Layout constants are shared by every card so that inner padding and outer
+// gutters stay consistent:
+//   - every card uses the same 24px inner padding on all four sides
+//   - the composed row uses the same 16px gutter as the README paragraph gaps
 
 const FONT =
   "-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif";
@@ -62,6 +67,13 @@ const LANGUAGE_COLORS = {
   SCSS: '#c6538c',
 };
 
+const PAD = 24;
+const TITLE_Y = 38; // 18px title, cap top sits on the 24px padding line
+const SUBTITLE_Y = 60;
+const HALF_WIDTH = 422;
+const ROW_GAP = 16;
+const ROW_HEIGHT = 360;
+
 function esc(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -108,7 +120,7 @@ function languageColor(name, palette, index) {
 export function renderStatsSvg(stats, labels, palette) {
   const width = 860;
   const height = 128;
-  const gap = 12;
+  const gap = 16;
   const cardWidth = (width - gap * 3) / 4;
   const cards = [
     { value: stats.active, label: labels.activeProjects, accent: palette.violet },
@@ -122,9 +134,9 @@ export function renderStatsSvg(stats, labels, palette) {
       const x = index * (cardWidth + gap);
       return [
         `<rect x="${x + 0.5}" y="0.5" width="${cardWidth - 1}" height="${height - 1}" rx="16" fill="${palette.bg}" stroke="${palette.border}"/>`,
-        `<rect x="${x + 20}" y="20" width="26" height="4" rx="2" fill="${item.accent}"/>`,
-        `<text x="${x + 20}" y="49" font-size="13" font-weight="500" fill="${palette.muted}">${esc(item.label)}</text>`,
-        `<text x="${x + 20}" y="94" font-size="36" font-weight="700" letter-spacing="-0.8" fill="${palette.text}">${esc(fmtInt(item.value))}</text>`,
+        `<rect x="${x + PAD}" y="${PAD}" width="26" height="4" rx="2" fill="${item.accent}"/>`,
+        `<text x="${x + PAD}" y="54" font-size="13" font-weight="500" fill="${palette.muted}">${esc(item.label)}</text>`,
+        `<text x="${x + PAD}" y="104" font-size="36" font-weight="700" letter-spacing="-0.8" fill="${palette.text}">${esc(fmtInt(item.value))}</text>`,
       ].join('\n');
     })
     .join('\n');
@@ -185,10 +197,10 @@ function pickDateTicks(history, maxTicks = 8) {
 export function renderStarHistorySvg(history, labels, palette) {
   const width = 860;
   const height = 340;
-  const left = 72;
-  const right = 828;
+  const left = 58;
+  const right = width - PAD; // 836
   const top = 96;
-  const bottom = 274;
+  const bottom = 288;
 
   const points = history.length
     ? history
@@ -249,9 +261,9 @@ export function renderStarHistorySvg(history, labels, palette) {
     `</linearGradient>`,
     `</defs>`,
     card(width, height, palette),
-    `<text x="30" y="37" font-size="18" font-weight="700" fill="${palette.text}">${esc(labels.starHistoryTitle)}</text>`,
-    `<text x="30" y="59" font-size="13" fill="${palette.muted}">${esc(labels.starHistorySubtitle)}</text>`,
-    `<text x="${right}" y="41" text-anchor="end" font-size="30" font-weight="700" letter-spacing="-0.8" fill="${palette.text}">${esc(fmtInt(latest))}</text>`,
+    `<text x="${PAD}" y="${TITLE_Y}" font-size="18" font-weight="700" fill="${palette.text}">${esc(labels.starHistoryTitle)}</text>`,
+    `<text x="${PAD}" y="${SUBTITLE_Y}" font-size="13" fill="${palette.muted}">${esc(labels.starHistorySubtitle)}</text>`,
+    `<text x="${right}" y="45" text-anchor="end" font-size="30" font-weight="700" letter-spacing="-0.8" fill="${palette.text}">${esc(fmtInt(latest))}</text>`,
     `<text x="${right}" y="61" text-anchor="end" font-size="12" fill="${palette.muted}">${esc(labels.historyCaption(firstMonth))}</text>`,
     grid,
     `<path d="${areaPath}" fill="url(#sh-area)"/>`,
@@ -271,19 +283,14 @@ export function renderStarHistorySvg(history, labels, palette) {
   );
 }
 
-/**
- * Donut chart of aggregated code bytes per language.
- * data: { languages: [{ name, bytes }], repoCount }
- */
-export function renderLanguagesSvg(data, labels, palette) {
-  const width = 420;
-  const height = 360;
+function buildLanguagesBody(data, labels, palette, width) {
   const languages = [...data.languages].sort((a, b) => b.bytes - a.bytes);
   const totalBytes = languages.reduce((sum, item) => sum + item.bytes, 0);
-  const centerX = 116;
-  const centerY = 214;
+  const centerX = PAD + 68 + 12; // left edge of the donut ring sits on the 24px padding
+  const centerY = 225;
   const radius = 68;
   const strokeWidth = 24;
+  const right = width - PAD;
 
   let slices = [];
   if (totalBytes > 0) {
@@ -308,9 +315,9 @@ export function renderLanguagesSvg(data, labels, palette) {
     : labels.noLanguageData;
 
   let body = [
-    card(width, height, palette),
-    `<text x="24" y="33" font-size="18" font-weight="700" fill="${palette.text}">${esc(labels.languageMixTitle)}</text>`,
-    `<text x="24" y="54" font-size="12.5" fill="${palette.muted}">${esc(labels.languageMixSubtitle)}</text>`,
+    card(width, ROW_HEIGHT, palette),
+    `<text x="${PAD}" y="${TITLE_Y}" font-size="18" font-weight="700" fill="${palette.text}">${esc(labels.languageMixTitle)}</text>`,
+    `<text x="${PAD}" y="${SUBTITLE_Y}" font-size="12.5" fill="${palette.muted}">${esc(labels.languageMixSubtitle)}</text>`,
     `<circle cx="${centerX}" cy="${centerY}" r="${radius}" fill="none" stroke="${palette.track}" stroke-width="${strokeWidth}"/>`,
   ].join('\n');
 
@@ -325,16 +332,20 @@ export function renderLanguagesSvg(data, labels, palette) {
         return segment;
       })
       .join('\n');
+
+    const rowHeight = 27;
+    const legendTop = centerY - ((slices.length - 1) * rowHeight) / 2;
     const legend = slices
       .map((slice, index) => {
-        const y = 110 + index * 26;
+        const y = legendTop + index * rowHeight;
         return [
-          `<circle cx="${218}" cy="${y - 4.5}" r="5" fill="${slice.color}"/>`,
-          `<text x="232" y="${y}" font-size="13" font-weight="500" fill="${palette.text}">${esc(slice.name)}</text>`,
-          `<text x="396" y="${y}" text-anchor="end" font-size="12" fill="${palette.muted}">${esc(fmtPercent(slice.bytes / totalBytes))}</text>`,
+          `<circle cx="210" cy="${(y - 4.5).toFixed(1)}" r="5" fill="${slice.color}"/>`,
+          `<text x="224" y="${y.toFixed(1)}" font-size="13" font-weight="500" fill="${palette.text}">${esc(slice.name)}</text>`,
+          `<text x="${right}" y="${y.toFixed(1)}" text-anchor="end" font-size="12" fill="${palette.muted}">${esc(fmtPercent(slice.bytes / totalBytes))}</text>`,
         ].join('\n');
       })
       .join('\n');
+
     body += [
       '',
       segments,
@@ -346,21 +357,26 @@ export function renderLanguagesSvg(data, labels, palette) {
     body += `\n<text x="${centerX}" y="${centerY + 5}" text-anchor="middle" font-size="13" fill="${palette.muted}">${esc(labels.noLanguageData)}</text>`;
   }
 
-  return frame(width, height, `${labels.languageMixTitle} — ${aria}`, body);
+  return { body, aria };
 }
 
 /**
- * Horizontal bars for the most-starred repositories.
- * data: { repositories, totalRepos, starredCount }
+ * Donut chart of aggregated code bytes per language.
+ * data: { languages: [{ name, bytes }], repoCount }
  */
-export function renderRepositoriesSvg(data, labels, palette) {
-  const width = 420;
-  const height = 360;
+export function renderLanguagesSvg(data, labels, palette, width = HALF_WIDTH) {
+  const { body, aria } = buildLanguagesBody(data, labels, palette, width);
+  return frame(width, ROW_HEIGHT, `${labels.languageMixTitle} — ${aria}`, body);
+}
+
+function buildRepositoriesBody(data, labels, palette, width) {
   const top = data.repositories.filter((repo) => repo.stargazers_count > 0).slice(0, 6);
   const maxStars = top.length ? top[0].stargazers_count : 1;
-  const trackX = 24;
-  const trackWidth = 372;
+  const trackX = PAD;
+  const trackWidth = width - PAD * 2;
+  const trackRight = width - PAD;
   const trackHeight = 10;
+  const footerY = ROW_HEIGHT - PAD - 3; // baseline with the descender on the 24px padding line
 
   const aria = top.length
     ? top.map((repo) => `${repo.name}: ${repo.stargazers_count}`).join(' · ')
@@ -373,22 +389,24 @@ export function renderRepositoriesSvg(data, labels, palette) {
     `<stop offset="1" stop-color="${palette.cyan}"/>`,
     `</linearGradient>`,
     '</defs>',
-    card(width, height, palette),
-    `<text x="24" y="33" font-size="18" font-weight="700" fill="${palette.text}">${esc(labels.mostStarredTitle)}</text>`,
-    `<text x="24" y="54" font-size="12.5" fill="${palette.muted}">${esc(labels.mostStarredSubtitle)}</text>`,
+    card(width, ROW_HEIGHT, palette),
+    `<text x="${PAD}" y="${TITLE_Y}" font-size="18" font-weight="700" fill="${palette.text}">${esc(labels.mostStarredTitle)}</text>`,
+    `<text x="${PAD}" y="${SUBTITLE_Y}" font-size="12.5" fill="${palette.muted}">${esc(labels.mostStarredSubtitle)}</text>`,
   ].join('\n');
 
   if (top.length) {
-    const spacing = Math.min(46, 242 / top.length);
+    const firstY = 98;
+    const lastY = 287;
+    const spacing = top.length > 1 ? Math.min(46, (lastY - firstY) / (top.length - 1)) : 46;
     const rows = top
       .map((repo, index) => {
-        const nameY = 96 + index * spacing;
+        const nameY = firstY + index * spacing;
         const barY = nameY + 9;
         const barWidth = Math.max(6, Math.round((repo.stargazers_count / maxStars) * trackWidth));
         const name = repo.name.length > 30 ? `${repo.name.slice(0, 29)}…` : repo.name;
         return [
           `<text x="${trackX}" y="${nameY.toFixed(1)}" font-size="13" font-weight="600" fill="${palette.text}">${esc(name)}</text>`,
-          `<text x="${trackX + trackWidth}" y="${nameY.toFixed(1)}" text-anchor="end" font-size="13" font-weight="600" fill="${palette.secondary}">${esc(fmtInt(repo.stargazers_count))}</text>`,
+          `<text x="${trackRight}" y="${nameY.toFixed(1)}" text-anchor="end" font-size="13" font-weight="600" fill="${palette.secondary}">${esc(fmtInt(repo.stargazers_count))}</text>`,
           `<rect x="${trackX}" y="${barY.toFixed(1)}" width="${trackWidth}" height="${trackHeight}" rx="${trackHeight / 2}" fill="${palette.track}"/>`,
           `<rect x="${trackX}" y="${barY.toFixed(1)}" width="${barWidth}" height="${trackHeight}" rx="${trackHeight / 2}" fill="url(#rp-bar)"/>`,
         ].join('\n');
@@ -396,10 +414,44 @@ export function renderRepositoriesSvg(data, labels, palette) {
       .join('\n');
     body += `\n${rows}`;
   } else {
-    body += `\n<text x="${width / 2}" y="196" text-anchor="middle" font-size="13" fill="${palette.muted}">${esc(labels.noStars)}</text>`;
+    body += `\n<text x="${width / 2}" y="198" text-anchor="middle" font-size="13" fill="${palette.muted}">${esc(labels.noStars)}</text>`;
   }
 
-  body += `\n<text x="24" y="342" font-size="12" fill="${palette.muted}">${esc(labels.repositoriesFooter(data.starredCount, data.totalRepos, top.length))}</text>`;
+  body += `\n<text x="${PAD}" y="${footerY}" font-size="12" fill="${palette.muted}">${esc(labels.repositoriesFooter(data.starredCount, data.totalRepos, top.length))}</text>`;
 
-  return frame(width, height, `${labels.mostStarredTitle} — ${aria}`, body);
+  return { body, aria };
+}
+
+/**
+ * Horizontal bars for the most-starred repositories.
+ * data: { repositories, totalRepos, starredCount }
+ */
+export function renderRepositoriesSvg(data, labels, palette, width = HALF_WIDTH) {
+  const { body, aria } = buildRepositoriesBody(data, labels, palette, width);
+  return frame(width, ROW_HEIGHT, `${labels.mostStarredTitle} — ${aria}`, body);
+}
+
+/**
+ * The two half-width cards composed into one 860px row. The 16px gap between
+ * the cards matches the vertical paragraph gap used in the README.
+ * data: { languages, repoCount, repositories, totalRepos, starredCount }
+ */
+export function renderChartsRowSvg(data, labels, palette) {
+  const width = HALF_WIDTH * 2 + ROW_GAP;
+  const languages = buildLanguagesBody(data, labels, palette, HALF_WIDTH);
+  const repositories = buildRepositoriesBody(data, labels, palette, HALF_WIDTH);
+  const body = [
+    '<g transform="translate(0 0)">',
+    languages.body,
+    '</g>',
+    `<g transform="translate(${HALF_WIDTH + ROW_GAP} 0)">`,
+    repositories.body,
+    '</g>',
+  ].join('\n');
+  return frame(
+    width,
+    ROW_HEIGHT,
+    `${labels.languageMixTitle} — ${languages.aria} · ${labels.mostStarredTitle} — ${repositories.aria}`,
+    body,
+  );
 }
