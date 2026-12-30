@@ -47,7 +47,7 @@
 
 | 项目 | 简介 | 语言 | Stars |
 | --- | --- | --- | :---: |
-| [verifin](https://github.com/LumiDesk/verifin) | 完全免费 · 开源 · 数据自主的 Android 记账应用 · Google Play 已上架 | Dart | 220 |
+| [verifin](https://github.com/LumiDesk/verifin) | 完全免费 · 开源 · 数据自主的 Android 记账应用 · Google Play 已上架 | Dart | 222 |
 | [islet](https://github.com/LumiDesk/islet) | 在信息爆炸的互联网海洋里，这个起始页就是属于你个人的数字小岛。 | TypeScript | 10 |
 | [hexo-theme-tessera](https://github.com/LumiDesk/hexo-theme-tessera) | Tessera，一个适用于 Hexo 的现代化、美观且功能丰富的主题。 | JavaScript | 7 |
 | [keycase](https://github.com/LumiDesk/keycase) | Local-first, offline Android password manager and TOTP authenticator. No account, no cloud, no INTERNET permission. | Dart | 1 |
