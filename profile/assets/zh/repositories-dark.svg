@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="422" height="360" viewBox="0 0 422 360" role="img" aria-label="Star 最多的项目 — verifin: 222 · islet: 10 · hexo-theme-tessera: 7 · whale-companion: 2 · keycase: 1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif">
-<title>Star 最多的项目 — verifin: 222 · islet: 10 · hexo-theme-tessera: 7 · whale-companion: 2 · keycase: 1</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="422" height="360" viewBox="0 0 422 360" role="img" aria-label="Star 最多的项目 — verifin: 222 · islet: 10 · hexo-theme-tessera: 6 · whale-companion: 2 · keycase: 1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'Noto Sans', sans-serif">
+<title>Star 最多的项目 — verifin: 222 · islet: 10 · hexo-theme-tessera: 6 · whale-companion: 2 · keycase: 1</title>
 <defs>
 <linearGradient id="rp-bar" x1="0" y1="0" x2="1" y2="0">
 <stop offset="0" stop-color="#8b7bff"/>
@@ -18,9 +18,9 @@
 <rect x="24" y="153.0" width="374" height="10" rx="5" fill="#1b2637"/>
 <rect x="24" y="153.0" width="17" height="10" rx="5" fill="url(#rp-bar)"/>
 <text x="24" y="190.0" font-size="13" font-weight="600" fill="#e6edf7">hexo-theme-tessera</text>
-<text x="398" y="190.0" text-anchor="end" font-size="13" font-weight="600" fill="#aebccf">7</text>
+<text x="398" y="190.0" text-anchor="end" font-size="13" font-weight="600" fill="#aebccf">6</text>
 <rect x="24" y="199.0" width="374" height="10" rx="5" fill="#1b2637"/>
-<rect x="24" y="199.0" width="12" height="10" rx="5" fill="url(#rp-bar)"/>
+<rect x="24" y="199.0" width="10" height="10" rx="5" fill="url(#rp-bar)"/>
 <text x="24" y="236.0" font-size="13" font-weight="600" fill="#e6edf7">whale-companion</text>
 <text x="398" y="236.0" text-anchor="end" font-size="13" font-weight="600" fill="#aebccf">2</text>
 <rect x="24" y="245.0" width="374" height="10" rx="5" fill="#1b2637"/>

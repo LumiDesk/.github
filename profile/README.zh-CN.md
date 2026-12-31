@@ -49,7 +49,7 @@
 | --- | --- | --- | :---: |
 | [verifin](https://github.com/LumiDesk/verifin) | 完全免费 · 开源 · 数据自主的 Android 记账应用 · Google Play 已上架 | Dart | 222 |
 | [islet](https://github.com/LumiDesk/islet) | 在信息爆炸的互联网海洋里，这个起始页就是属于你个人的数字小岛。 | TypeScript | 10 |
-| [hexo-theme-tessera](https://github.com/LumiDesk/hexo-theme-tessera) | Tessera，一个适用于 Hexo 的现代化、美观且功能丰富的主题。 | JavaScript | 7 |
+| [hexo-theme-tessera](https://github.com/LumiDesk/hexo-theme-tessera) | Tessera，一个适用于 Hexo 的现代化、美观且功能丰富的主题。 | JavaScript | 6 |
 | [keycase](https://github.com/LumiDesk/keycase) | Local-first, offline Android password manager and TOTP authenticator. No account, no cloud, no INTERNET permission. | Dart | 1 |
 | [dsh-wallet-pill](https://github.com/LumiDesk/dsh-wallet-pill) | DeepSeek Harness 余额胶囊：输入框下方显示账户余额，点开查看峰谷价目与切换倒计时。 | TypeScript | 0 |
 | [dsh-archive-desk](https://github.com/LumiDesk/dsh-archive-desk) | Archived-conversation workspace for DeepSeek Harness: browse with previews, restore, recycle, and permanently delete — batch actions, crash-safe transactions, and an Agent-callable tool. 归档会话工作台：预览、恢复、回收站、彻底删除，支持批量与 Agent 调用。 | TypeScript | 0 |
